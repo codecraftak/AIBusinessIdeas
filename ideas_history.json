@@ -545,5 +545,17 @@
             "upright column damage",
             "RMI rack safety"
         ]
+    },
+    {
+        "id": "bccd39cd-7bd4-45e5-bc5b-e6597424db91",
+        "date": "2026-11-29",
+        "idea_name": "BenchTone OS",
+        "topic": "Luthier & Musical Instrument Repair Shop Operations Tech",
+        "keywords": [
+            "luthier repair tracking",
+            "guitar restoration workflow",
+            "instrument intake condition mapping",
+            "repair shop bench management"
+        ]
     }
 ]

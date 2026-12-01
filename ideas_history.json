@@ -557,5 +557,17 @@
             "instrument intake condition mapping",
             "repair shop bench management"
         ]
+    },
+    {
+        "id": "a4d55ebc-0ffe-424f-a9e2-b6ec580f95c8",
+        "date": "2026-12-01",
+        "idea_name": "WattAir OS",
+        "topic": "Industrial Manufacturing Tech & Energy Waste Automation",
+        "keywords": [
+            "compressed air audit",
+            "energy waste calculator",
+            "plant maintenance software",
+            "ISO 50001 compliance"
+        ]
     }
 ]

@@ -569,5 +569,17 @@
             "plant maintenance software",
             "ISO 50001 compliance"
         ]
+    },
+    {
+        "id": "cfc88c02-7f63-4197-b6ba-7f584868ccb4",
+        "date": "2026-12-04",
+        "idea_name": "DraftSentry",
+        "topic": "Self-Publishing Tech & Reader Engagement Analytics",
+        "keywords": [
+            "beta reader tracking",
+            "manuscript leak prevention",
+            "self-publishing analytics",
+            "dynamic watermarking"
+        ]
     }
 ]

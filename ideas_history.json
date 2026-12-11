@@ -630,5 +630,17 @@
             "tint shop management",
             "film warranty tracking"
         ]
+    },
+    {
+        "id": "de3eb65f-ffdb-469b-b162-21b622b1d5d2",
+        "date": "2026-12-11",
+        "idea_name": "BounceAudit OS",
+        "topic": "Commercial Trampoline & Adventure Park Safety Operations Tech",
+        "keywords": [
+            "trampoline park safety",
+            "foam pit inspection",
+            "adventure park maintenance",
+            "jump mat compliance"
+        ]
     }
 ]

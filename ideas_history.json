@@ -642,5 +642,17 @@
             "adventure park maintenance",
             "jump mat compliance"
         ]
+    },
+    {
+        "id": "76bf6c67-b35f-467d-9607-586793ea3411",
+        "date": "2026-12-12",
+        "idea_name": "DispoCert Pro",
+        "topic": "IT Asset Disposition (ITAD) & Serialized Data Destruction Compliance Tech",
+        "keywords": [
+            "ITAD compliance software",
+            "hard drive destruction certificate",
+            "NIST 800-88 audit log",
+            "MSP asset disposal"
+        ]
     }
 ]

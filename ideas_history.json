@@ -654,5 +654,18 @@
             "NIST 800-88 audit log",
             "MSP asset disposal"
         ]
+    },
+    {
+        "id": "118e1a68-711f-4b4a-8643-c0d28bf5f546",
+        "date": "2026-12-13",
+        "idea_name": "PlayAudit Flow",
+        "topic": "Municipal & School District Playground Safety Compliance Tech",
+        "keywords": [
+            "playground safety compliance",
+            "ASTM F1487 inspection",
+            "municipal park maintenance",
+            "CPSC safety audit",
+            "fall surface depth logging"
+        ]
     }
 ]

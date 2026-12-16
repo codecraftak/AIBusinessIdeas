@@ -678,5 +678,16 @@
             "industrial battery watering log",
             "warehouse equipment lifecycle"
         ]
+    },
+    {
+        "id": "82476ad3-0af5-4a1d-966c-04642524fdea",
+        "date": "2026-12-16",
+        "idea_name": "SanitiFlow DME",
+        "topic": "Durable Medical Equipment Sanitization & Serialized Audit Compliance Tech",
+        "keywords": [
+            "DME equipment sanitization",
+            "medical rental inspection software",
+            "serialized asset sanitization log"
+        ]
     }
 ]

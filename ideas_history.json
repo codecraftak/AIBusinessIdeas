@@ -689,5 +689,16 @@
             "medical rental inspection software",
             "serialized asset sanitization log"
         ]
+    },
+    {
+        "id": "15f5809c-a116-4197-b62d-180a4b469a60",
+        "date": "2026-12-17",
+        "idea_name": "SludgePass OS",
+        "topic": "On-Site Wastewater & Septic Tank Service Operations Tech",
+        "keywords": [
+            "septic pumping software",
+            "wastewater inspection compliance",
+            "septic tank maintenance log"
+        ]
     }
 ]

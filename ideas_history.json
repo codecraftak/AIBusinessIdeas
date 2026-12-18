@@ -700,5 +700,17 @@
             "wastewater inspection compliance",
             "septic tank maintenance log"
         ]
+    },
+    {
+        "id": "39f86747-ef2e-4092-801a-ad633e45b415",
+        "date": "2026-12-18",
+        "idea_name": "LaneCheck OS",
+        "topic": "Commercial Bowling Alley Operations & USBC Compliance Software",
+        "keywords": [
+            "bowling lane maintenance",
+            "USBC oil pattern compliance",
+            "bowling mechanic logging",
+            "lane friction tracking"
+        ]
     }
 ]

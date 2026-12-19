@@ -712,5 +712,17 @@
             "bowling mechanic logging",
             "lane friction tracking"
         ]
+    },
+    {
+        "id": "3402e79b-59ea-4f70-ad31-0513b4d242bc",
+        "date": "2026-12-19",
+        "idea_name": "CadenceGrid",
+        "topic": "K-12 & Collegiate Performing Arts Logistics & Equipment Management SaaS",
+        "keywords": [
+            "marching band inventory",
+            "band director software",
+            "school instrument tracking",
+            "uniform checkout tech"
+        ]
     }
 ]

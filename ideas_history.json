@@ -724,5 +724,17 @@
             "school instrument tracking",
             "uniform checkout tech"
         ]
+    },
+    {
+        "id": "7c9ae477-190a-4c1c-9fcb-15f4940a7a2d",
+        "date": "2026-12-20",
+        "idea_name": "PressurePass OS",
+        "topic": "Heavy Equipment Hydraulic Safety & Construction Spill Compliance Tech",
+        "keywords": [
+            "hydraulic hose wear tracking",
+            "EPA spill prevention",
+            "heavy equipment compliance",
+            "construction machinery fluid audit"
+        ]
     }
 ]

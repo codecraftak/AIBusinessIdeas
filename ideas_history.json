@@ -747,5 +747,16 @@
             "SAG-AFTRA turnaround rest log",
             "production call sheet compliance"
         ]
+    },
+    {
+        "id": "5d0f3a55-83a4-492f-9fb6-e2165d93bb80",
+        "date": "2026-12-23",
+        "idea_name": "RV Inspector Sync",
+        "topic": "Mobile RV Inspection & Pre-Purchase Safety Compliance Tech",
+        "keywords": [
+            "RV Inspection Software",
+            "Mobile Camper Audit",
+            "NRVIA Report Generator"
+        ]
     }
 ]

@@ -758,5 +758,17 @@
             "Mobile Camper Audit",
             "NRVIA Report Generator"
         ]
+    },
+    {
+        "id": "35e87948-6076-4f88-9868-33fc9ff9469c",
+        "date": "2026-12-24",
+        "idea_name": "FermentOps",
+        "topic": "Commercial Bakery Operations & Fermentation Quality Compliance",
+        "keywords": [
+            "artisan bakery software",
+            "dough fermentation log",
+            "batch consistency engine",
+            "baking quality assurance"
+        ]
     }
 ]

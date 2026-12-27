@@ -794,5 +794,16 @@
             "horology calibration ledger",
             "watchmaker service passport"
         ]
+    },
+    {
+        "id": "27b32086-cb9b-4189-9587-15a7b705cda2",
+        "date": "2026-12-27",
+        "idea_name": "DrainSentry OS",
+        "topic": "Commercial Car Wash Operations & Environmental Water Runoff Compliance",
+        "keywords": [
+            "car wash water reclamation",
+            "NPDES storm water compliance",
+            "car wash chemical runoff log"
+        ]
     }
 ]

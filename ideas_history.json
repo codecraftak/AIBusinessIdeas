@@ -805,5 +805,17 @@
             "NPDES storm water compliance",
             "car wash chemical runoff log"
         ]
+    },
+    {
+        "id": "97fa0447-27b3-4ca6-9240-5606f2773ee2",
+        "date": "2026-12-28",
+        "idea_name": "LaundroPulse OS",
+        "topic": "Commercial Laundromat Operations & Utility Anomaly Detection SaaS",
+        "keywords": [
+            "laundromat management",
+            "utility drift monitoring",
+            "commercial washer uptime",
+            "laundromat revenue tracking"
+        ]
     }
 ]

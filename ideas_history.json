@@ -817,5 +817,17 @@
             "commercial washer uptime",
             "laundromat revenue tracking"
         ]
+    },
+    {
+        "id": "d9c48366-4bb8-433b-b029-5220544b10d2",
+        "date": "2026-12-30",
+        "idea_name": "GlacierPass OS",
+        "topic": "Commercial Hospitality & Healthcare Ice Machine Hygiene Compliance Tech",
+        "keywords": [
+            "ice machine sanitization",
+            "water filter lifecycle tracking",
+            "health department ice compliance",
+            "hospital ice machine audit"
+        ]
     }
 ]

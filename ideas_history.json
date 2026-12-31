@@ -829,5 +829,17 @@
             "health department ice compliance",
             "hospital ice machine audit"
         ]
+    },
+    {
+        "id": "df62af65-5b24-4c86-bef4-e04dc11a437e",
+        "date": "2026-12-31",
+        "idea_name": "AnhydrousGuard OS",
+        "topic": "Industrial Cold Storage & Ammonia Refrigeration Regulatory Compliance",
+        "keywords": [
+            "ammonia safety compliance",
+            "OSHA PSM software",
+            "IIAR maintenance log",
+            "cold storage audit software"
+        ]
     }
 ]

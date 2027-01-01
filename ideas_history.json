@@ -841,5 +841,16 @@
             "IIAR maintenance log",
             "cold storage audit software"
         ]
+    },
+    {
+        "id": "22a63ae8-4ff4-40fb-97cd-ed11c15c5ad4",
+        "date": "2027-01-01",
+        "idea_name": "RangeLead OS",
+        "topic": "Commercial Shooting Range Environmental Lead Compliance & Waste Automation",
+        "keywords": [
+            "shooting range lead compliance",
+            "EPA lead waste manifest",
+            "OSHA blood lead tracking"
+        ]
     }
 ]

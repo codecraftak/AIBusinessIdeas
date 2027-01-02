@@ -852,5 +852,17 @@
             "EPA lead waste manifest",
             "OSHA blood lead tracking"
         ]
+    },
+    {
+        "id": "bac9c160-3dcd-4f12-865b-e25e2ff0270f",
+        "date": "2027-01-02",
+        "idea_name": "VibePulse OS",
+        "topic": "Demolition Engineering & Quarry Blasting Vibration Safety SaaS",
+        "keywords": [
+            "seismograph blast tracking",
+            "peak particle velocity log",
+            "demolition vibration compliance",
+            "scaled distance calculator"
+        ]
     }
 ]
